@@ -1,0 +1,43 @@
+#!/usr/bin/env bash
+#
+# Blocks a push when site.css or site.js no longer matches the content hash in
+# its filename. Without this, the stylesheet can change while its name does not,
+# and a returning visitor gets new HTML with a cached old stylesheet.
+#
+# Enabled per clone, since git does not version .git/hooks:
+#
+#     git config core.hooksPath .githooks
+#
+# To push past it once, for a change you know does not touch those two files:
+#
+#     git push --no-verify
+
+set -u
+
+repo_root="$(git rev-parse --show-toplevel)"
+script="$repo_root/tools/hash-assets.py"
+
+if [ ! -f "$script" ]; then
+  echo "pre-push: $script is missing, skipping the asset hash check" >&2
+  exit 0
+fi
+
+if ! command -v python3 >/dev/null 2>&1; then
+  echo "pre-push: python3 not found, cannot check the asset hashes" >&2
+  echo "          install python3, or push with --no-verify if you are sure" >&2
+  exit 1
+fi
+
+if ! python3 "$script" --check; then
+  echo >&2
+  echo "pre-push: blocked. The stylesheet or the script changed without its" >&2
+  echo "          filename changing, so browsers would serve a cached copy." >&2
+  echo >&2
+  echo "          Fix it with:" >&2
+  echo "            python3 tools/hash-assets.py" >&2
+  echo "            git add -A && git commit --amend --no-edit" >&2
+  echo >&2
+  exit 1
+fi
+
+exit 0
