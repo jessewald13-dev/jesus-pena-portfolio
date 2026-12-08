@@ -594,34 +594,9 @@ button { font: inherit; color: inherit; }
 
 @media (max-width: 760px) { .build__shots { grid-template-columns: 1fr; } }
 
-/* ---------- case studies ---------- */
-.cs { padding-block: 0 var(--sp-row); }
-.cs:last-of-type { padding-bottom: 0; }
-.cs__card {
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: var(--r);
-  box-shadow: var(--shadow-card);
-  padding: var(--sp-card);
-}
-.cs__grid {
-  display: grid; grid-template-columns: 200px minmax(0, 1fr);
-  gap: clamp(1.25rem, 3vw, 2.75rem);
-  /* stretch, not start: the meta rule should run the full height of the
-     card rather than stopping under the last line of the meta block */
-  align-items: stretch;
-}
-.cs__meta { padding-right: 1rem; border-right: 1px solid var(--line-soft); }
-.cs__client { font-size: .95rem; font-weight: 500; }
-.cs__role { font-size: .85rem; color: var(--muted); margin-top: .3rem; line-height: 1.45; }
-.cs__year { font-size: .78rem; color: var(--muted); margin-top: .6rem; }
-
-.cs__title {
-  font-weight: 560;
-  font-size: clamp(1.25rem, 1.05rem + .8vw, 1.65rem);
-  line-height: 1.2; letter-spacing: -.02em;
-  max-width: 26ch; margin-bottom: var(--sp-row);
-}
+/* ---------- case study internals ----------
+   The card shell moved to .client. These are the parts the client blocks
+   still use for their Strategy copy, their stat rows and the budget figure. */
 .cs__steps { display: grid; gap: 1.35rem; max-width: 64ch; }
 .step h5 {
   font-size: .74rem; font-weight: 500; text-transform: uppercase; letter-spacing: .13em;
@@ -661,39 +636,10 @@ button { font: inherit; color: inherit; }
 .results span { font-size: .93rem; color: var(--muted); line-height: 1.5; }
 
 @media (max-width: 1000px) {
-  .cs__grid { grid-template-columns: 1fr; gap: 1.25rem; }
-  .cs__meta { padding: 0 0 1.1rem; border-right: 0; border-bottom: 1px solid var(--line-soft); }
   .results li { grid-template-columns: 1fr; gap: .35rem; }
 }
 
-/* Group headings inside the marketing section. Deliberately serif headings
-   rather than uppercase labels, so the page does not gain another eyebrow. */
-.group { margin-bottom: var(--sp-row); }
-.group__title {
-  font-weight: 550;
-  font-size: clamp(1.35rem, 1.1rem + .9vw, 1.85rem);
-  letter-spacing: -.015em; line-height: 1.2;
-}
-.group__sub { margin-top: .7rem; color: var(--muted); font-size: .97rem; max-width: 56ch; }
-.group .link { margin-top: 1rem; }
-
-/* Campaign collateral reads as a contact sheet: a grid you scan, rather than
-   a rail you click through one piece at a time. */
-.sheets {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-  gap: clamp(1rem, 2vw, 1.6rem);
-  margin-bottom: var(--sp-block);
-}
-.sheets .sheet__btn { height: clamp(230px, 24vw, 330px); }
-.sheets .sheet__cap { font-size: .82rem; margin-top: .7rem; }
-
-/* Two up on phones: eleven full-width tiles is a needlessly long scroll */
-@media (max-width: 620px) {
-  .sheets { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem; }
-  .sheets .sheet__btn { height: 62vw; padding: 10px; }
-  .sheets .sheet__cap { font-size: .76rem; margin-top: .5rem; }
-}
+/* ---------- lightbox tile button ---------- */
 .sheet__btn {
   /* a plain block, not a grid: a percentage height on a grid item does not
      resolve against the grid area here, which left the image at its auto
@@ -713,8 +659,6 @@ button { font: inherit; color: inherit; }
    max-width/max-height pairing silently let tall artwork overflow the
    frame and get clipped by the button's overflow: hidden. */
 .sheet__btn img { width: 100%; height: 100%; object-fit: contain; }
-.sheet__cap { margin-top: 1rem; font-size: .87rem; color: var(--muted); line-height: 1.5; }
-.sheet__cap b { display: block; color: var(--ink); font-weight: 500; margin-bottom: .15rem; }
 
 /* ---------- leadership ---------- */
 .orgs { display: grid; gap: var(--sp-row); }
@@ -869,35 +813,10 @@ body.is-locked { overflow: hidden; }
   max-width: 58ch; color: var(--muted);
   font-size: clamp(1rem, .96rem + .25vw, 1.1rem); line-height: 1.6;
 }
-.group--spaced { margin-top: var(--sp-section); }
 
-/* ---------- reels ----------
-   One fixed 9:16 frame for every player so the row lines up. The 1M reel
-   runs larger and leads; the trend-format construction clip runs smaller. */
-.reels {
-  display: flex; flex-wrap: wrap; align-items: flex-start;
-  gap: clamp(1rem, 2vw, 1.5rem);
-}
-.reel { --reel-w: 206px; width: var(--reel-w); }
-.reel--feature { --reel-w: 302px; }
-.reel--sm { --reel-w: 168px; }
-
-/* The 1M reel leads on its own line. Sitting it inside the wrapped row made
-   its caption drop well below the three beside it and the whole block read
-   ragged, so it gets its own band with the caption alongside. */
-.reels--lead { margin-bottom: clamp(1.4rem, 3vw, 2.2rem); }
-.reels--lead .reel {
-  width: 100%; max-width: 720px;
-  display: grid; grid-template-columns: var(--reel-w) minmax(0, 1fr);
-  gap: clamp(1.1rem, 2.4vw, 1.9rem); align-items: center;
-}
-.reels--lead .reel__cap { margin-top: 0; }
-.reels--lead .reel__client { font-size: .82rem; }
-.reels--lead .reel__text {
-  margin-top: .35rem; color: var(--ink);
-  font-size: clamp(1rem, .95rem + .3vw, 1.15rem); line-height: 1.5;
-}
-
+/* ---------- reel player ----------
+   One fixed 9:16 frame for every player, used wherever a reel appears
+   inside a client block's work grid. */
 .reel__frame {
   position: relative;
   aspect-ratio: 9 / 16;
@@ -925,60 +844,6 @@ body.is-locked { overflow: hidden; }
 .reel__sound .ph { font-size: 1rem; }
 .reel__sound[aria-pressed="true"] { background: var(--gold); border-color: var(--gold); color: var(--navy); }
 
-.reel__cap { margin-top: .7rem; }
-.reel__client { font-size: .78rem; font-weight: 500; color: var(--accent); }
-.reel__text { margin-top: .2rem; font-size: .86rem; color: var(--muted); line-height: 1.45; }
-
-/* On a phone eight stacked full-screen videos is an endless column, so the
-   row becomes a swipe instead. */
-@media (max-width: 760px) {
-  .reels {
-    flex-wrap: nowrap; overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    scroll-padding-inline: var(--gutter);
-    margin-inline: calc(-1 * var(--gutter));
-    padding-inline: var(--gutter); padding-bottom: 1rem;
-    scrollbar-width: thin; scrollbar-color: var(--line) transparent;
-  }
-  .reel, .reel--feature, .reel--sm {
-    --reel-w: min(252px, 66vw);
-    flex: 0 0 var(--reel-w); scroll-snap-align: start;
-  }
-  /* the lead reel stays a single stacked tile rather than a one item swipe row */
-  .reels--lead {
-    display: block; overflow: visible;
-    margin-inline: 0; padding-inline: 0; padding-bottom: 0;
-  }
-  .reels--lead .reel {
-    --reel-w: min(300px, 78vw);
-    display: block; width: var(--reel-w); max-width: none;
-  }
-  .reels--lead .reel__cap { margin-top: .7rem; }
-}
-
-/* ---------- graphics gallery ---------- */
-.gfx-group { margin-bottom: var(--sp-block); }
-.gfx-group:last-child { margin-bottom: 0; }
-.gfx-group__title {
-  font-size: 1rem; font-weight: 550; letter-spacing: -.01em;
-  color: var(--ink); margin-bottom: 1rem;
-  padding-bottom: .7rem; border-bottom: 1px solid var(--line-soft);
-}
-.gfx {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-  gap: clamp(1rem, 2vw, 1.6rem);
-}
-/* carousels get double width so the slides are big enough to read */
-.gfx__item--wide { grid-column: span 2; }
-.gfx .sheet__btn { height: clamp(300px, 29vw, 400px); }
-.gfx__cap { margin-top: .85rem; font-size: .85rem; color: var(--muted); line-height: 1.5; }
-.gfx__cap b { display: block; color: var(--ink); font-weight: 550; margin-bottom: .15rem; }
-
-@media (max-width: 620px) {
-  .gfx { grid-template-columns: 1fr; }
-  .gfx__item--wide { grid-column: span 1; }
-}
 
 /* ---------- carousel ----------
    A multi-slide piece stays one tile that swipes, rather than being broken
@@ -1009,23 +874,6 @@ body.is-locked { overflow: hidden; }
 }
 .carousel { box-shadow: var(--shadow-lg); border-radius: var(--r); }
 
-/* ---------- collateral inside a campaign card ---------- */
-.sheets--inset {
-  margin-top: var(--sp-row); margin-bottom: 0;
-  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
-  gap: .9rem;
-}
-.sheets--inset .sheet__btn {
-  height: clamp(200px, 17vw, 250px);
-  box-shadow: var(--shadow-sm);
-  border: 1px solid var(--line-soft);
-}
-.sheets--inset .sheet__cap { font-size: .78rem; margin-top: .55rem; }
-@media (max-width: 620px) {
-  .sheets--inset { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .sheets--inset .sheet__btn { height: 42vw; }
-}
-
 /* ---------- build ---------- */
 .build__h2 {
   font-size: clamp(1.6rem, 1.15rem + 1.5vw, 2.35rem);
@@ -1040,6 +888,163 @@ body.is-locked { overflow: hidden; }
   margin-top: var(--sp-block);
   padding-top: var(--sp-row);
   border-top: 1px solid var(--line);
+}
+
+/* ============================================================
+   CLIENT BLOCKS
+   The marketing section is organised by who the work was for, not by
+   what format it took, so one client's video and design sit in the same
+   grid and the strategy and numbers that go with them sit underneath.
+   ============================================================ */
+
+/* jump nav: five blocks is enough that landing at the top of a long
+   section should not mean scrolling to find the one you came for */
+.jump {
+  display: flex; flex-wrap: wrap; gap: .5rem;
+  margin-top: calc(-1 * var(--sp-block) + .35rem);
+  margin-bottom: var(--sp-block);
+}
+.jump__link {
+  font-size: .82rem; font-weight: 450; line-height: 1;
+  padding: .55em .9em; border-radius: var(--r);
+  border: 1px solid var(--line); color: var(--ink-2);
+  background: var(--surface); text-decoration: none;
+  transition: border-color .2s var(--ease), color .2s var(--ease), background-color .2s var(--ease);
+}
+.jump__link:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-wash); }
+
+.client { padding-block: 0 var(--sp-row); }
+.client:last-of-type { padding-bottom: 0; }
+.client__card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  box-shadow: var(--shadow-card);
+  padding: var(--sp-card);
+}
+
+.client__head {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem 1.1rem;
+  padding-bottom: 1rem; border-bottom: 1px solid var(--line-soft);
+}
+.client__name {
+  font-weight: 560;
+  font-size: clamp(1.35rem, 1.1rem + 1vw, 1.95rem);
+  letter-spacing: -.025em; line-height: 1.15;
+}
+.client__role { font-size: .88rem; color: var(--muted); line-height: 1.45; }
+.client__dates { font-size: .78rem; color: var(--muted); }
+.client__summary {
+  margin-top: 1.1rem; max-width: 60ch;
+  font-size: clamp(1rem, .96rem + .25vw, 1.1rem);
+  line-height: 1.6; color: var(--ink-2);
+}
+
+.client__part { margin-top: var(--sp-block); }
+/* a client with design work but no strategy or numbers sits tighter */
+.client--compact .client__part { margin-top: var(--sp-row); }
+/* the small label that names each part of a block */
+.client__label {
+  font-size: .74rem; font-weight: 500; text-transform: uppercase; letter-spacing: .13em;
+  color: var(--muted); margin-bottom: 1.1rem;
+}
+.client__label--sub { margin-top: var(--sp-row); }
+
+/* a client with two distinct engagements gets a sub-block each */
+.sub { margin-top: var(--sp-block); }
+.sub + .sub { padding-top: var(--sp-block); border-top: 1px solid var(--line-soft); }
+.sub__head { margin-bottom: var(--sp-row); }
+.sub__title {
+  font-weight: 550;
+  font-size: clamp(1.2rem, 1.03rem + .72vw, 1.55rem);
+  line-height: 1.22; letter-spacing: -.02em; max-width: 28ch;
+}
+.sub__meta { margin-top: .45rem; font-size: .78rem; color: var(--muted); }
+
+/* ---------- the work grid ----------
+   Reels and graphics in one grid, one column width, each tile at its own
+   height. These pieces run from 1:1 to 9:16, so a single frame ratio would
+   letterbox most of them: a square spotlight in a 9:16 frame is more empty
+   card than artwork. Every tile is the piece itself at the column width,
+   which is what makes the block read as a contact sheet. */
+.work {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(188px, 1fr));
+  gap: clamp(.9rem, 1.8vw, 1.5rem);
+  align-items: start;
+}
+.work--tight { grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: .9rem; }
+.work .sheet__btn {
+  height: auto; padding: 0;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--line-soft);
+}
+/* no matting: the tile is the artwork, so it needs its natural height */
+.work .sheet__btn img { height: auto; }
+.work .carousel__slide .sheet__btn { border: 0; }
+.work__cap { margin-top: .7rem; font-size: .82rem; color: var(--muted); line-height: 1.45; }
+.work__cap b { display: block; color: var(--ink); font-weight: 500; margin-bottom: .12rem; }
+
+@media (max-width: 560px) {
+  .work, .work--tight { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; }
+  .work__cap { font-size: .76rem; margin-top: .5rem; }
+}
+
+/* ---------- featured piece ----------
+   The reel that outran everything else leads its block, with the number
+   beside it rather than a column of empty card. */
+.feature {
+  margin-top: var(--sp-block);
+  display: grid; grid-template-columns: minmax(0, 260px) minmax(0, 1fr);
+  gap: clamp(1.2rem, 3vw, 2.4rem); align-items: center;
+  max-width: 760px;
+}
+.feature__stat {
+  font-size: clamp(2.4rem, 1.7rem + 2.6vw, 3.6rem);
+  line-height: 1; letter-spacing: -.03em; color: var(--accent); font-weight: 500;
+}
+.feature__label {
+  margin-top: .5rem; font-size: .9rem; color: var(--ink);
+}
+.feature__note {
+  margin-top: .9rem; font-size: .93rem; color: var(--muted); line-height: 1.55; max-width: 34ch;
+}
+@media (max-width: 620px) {
+  .feature { grid-template-columns: min(260px, 72vw); gap: 1.1rem; }
+}
+
+/* ---------- testimonial ----------
+   Nothing renders until a quote exists: each block holds a commented
+   template, so an empty slot costs no markup and leaves no gap. */
+.quote {
+  margin: var(--sp-block) 0 0; padding: var(--sp-row) 0 0;
+  border-top: 1px solid var(--line-soft);
+  max-width: 60ch;
+}
+.quote blockquote p {
+  font-family: var(--font-display);
+  font-size: clamp(1.1rem, 1rem + .5vw, 1.35rem);
+  line-height: 1.5; color: var(--ink);
+}
+.quote figcaption { margin-top: .9rem; font-size: .85rem; color: var(--muted); }
+.quote figcaption b { color: var(--ink); font-weight: 500; }
+
+/* ---------- closing CTA ---------- */
+.workcta {
+  margin-top: var(--sp-section);
+  padding-top: var(--sp-block);
+  border-top: 1px solid var(--line);
+}
+.workcta__title {
+  /* sans, like every other heading on the page: Newsreader stays reserved
+     for the hero name so the serif keeps meaning something */
+  font-weight: 550;
+  font-size: clamp(1.6rem, 1.2rem + 1.5vw, 2.4rem);
+  line-height: 1.15; letter-spacing: -.025em;
+}
+.workcta__text {
+  margin: .9rem 0 1.5rem; max-width: 54ch;
+  color: var(--muted); font-size: 1rem; line-height: 1.6;
 }
 
 /* ---------- reduced motion ---------- */

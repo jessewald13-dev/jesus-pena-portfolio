@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="assets/fonts/phosphor.css">
-<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/site.css?v=3.1">
 <link rel="preload" as="image" href="assets/img/portrait.webp" imagesrcset="assets/img/portrait-sm.webp 620w, assets/img/portrait.webp 1200w" imagesizes="(max-width: 900px) 54vw, 34vw">
 
 <script>
@@ -117,572 +117,657 @@
   <div class="wrap">
     <h2 class="h2">Marketing</h2>
     <p class="section__lede">
-      Social video, campaign strategy and design for a state agency, a jewelry store and two
-      student organizations. Everything below is work I made and shipped.
+      Social video, campaign strategy and design, organised by who it was for. Everything below is
+      work I made and shipped.
     </p>
+
+    <nav class="jump" aria-label="Clients">
+      <a class="jump__link" href="#client-txdot">TxDOT</a>
+      <a class="jump__link" href="#client-jdg">JDG</a>
+      <a class="jump__link" href="#client-fbla-national">FBLA National</a>
+      <a class="jump__link" href="#client-utrgv-fbla">UTRGV FBLA</a>
+      <a class="jump__link" href="#client-sga">SGA</a>
+    </nav>
   </div>
 
-  <!-- ---------------- Reels ---------------- -->
-  <div class="wrap group">
-    <h3 class="group__title" id="reels">Reels</h3>
-    <p class="group__sub">Every reel here: concept, shoot, edit, and post by me. Tap a reel for sound.</p>
-  </div>
+  <!-- ============== 1. TxDOT Pharr District ============== -->
+  <article class="client" id="client-txdot">
+    <div class="wrap">
+      <div class="client__card">
 
+        <header class="client__head">
+          <h3 class="client__name">TxDOT Pharr District</h3>
+          <p class="client__role">Public Information Officer Intern</p>
+          <p class="client__dates mono">Mar 2026 to present</p>
+        </header>
+        <p class="client__summary">
+          I run the district's social accounts and make the video that goes on them.
+        </p>
+
+        <!-- the reel that outran everything else leads the block -->
+        <div class="feature">
+          <div class="feature__media">
+            <div class="reel__frame">
+              <video data-reel poster="assets/video/txdot-1m-reel-poster.jpg"
+                     muted loop playsinline preload="none"
+                     aria-label="TxDOT hiring reel. A worker in a hard hat and high visibility vest pushes open a door, captioned We are hiring.">
+                <source src="assets/video/txdot-1m-reel.mp4" type="video/mp4">
+              </video>
+              <button class="reel__sound" type="button" data-reel-sound aria-pressed="false" aria-label="Turn sound on for this reel">
+                <i class="ph ph-speaker-simple-x" aria-hidden="true" data-reel-sound-icon></i>
+              </button>
+            </div>
+          </div>
+          <div class="feature__text">
+            <p class="feature__stat mono">1M+</p>
+            <p class="feature__label">views on one hiring reel</p>
+            <p class="feature__note">
+              A hiring post for a Pharr role, cut to a trend format with a staff member on camera.
+              Eight seconds, no ad spend behind it.
+            </p>
+          </div>
+        </div>
+
+        <section class="client__part">
+          <h4 class="client__label">The work</h4>
+          <ul class="work" aria-label="TxDOT Pharr District video">
+            <li class="work__item">
+              <div class="reel__frame">
+                <video data-reel poster="assets/video/txdot-pedestrian-street-team-poster.jpg"
+                       muted loop playsinline preload="none"
+                       aria-label="TxDOT pedestrian safety reel. A street team stands by a roadway in the rain, captioned eighteen pedestrians were killed in the Rio Grande Valley last year.">
+                  <source src="assets/video/txdot-pedestrian-street-team.mp4" type="video/mp4">
+                </video>
+                <button class="reel__sound" type="button" data-reel-sound aria-pressed="false" aria-label="Turn sound on for this reel">
+                  <i class="ph ph-speaker-simple-x" aria-hidden="true" data-reel-sound-icon></i>
+                </button>
+              </div>
+              <p class="work__cap"><b>Pedestrian safety street campaign</b> Filmed in the rain with sign walkers.</p>
+            </li>
+
+            <li class="work__item">
+              <div class="reel__frame">
+                <video data-reel poster="assets/video/txdot-thanksgiving-travel-poster.jpg"
+                       muted loop playsinline preload="none"
+                       aria-label="TxDOT Thanksgiving travel reel. A district staff member stands in front of a Texas Department of Transportation sign and a traffic counter.">
+                  <source src="assets/video/txdot-thanksgiving-travel.mp4" type="video/mp4">
+                </video>
+                <button class="reel__sound" type="button" data-reel-sound aria-pressed="false" aria-label="Turn sound on for this reel">
+                  <i class="ph ph-speaker-simple-x" aria-hidden="true" data-reel-sound-icon></i>
+                </button>
+              </div>
+              <p class="work__cap"><b>Thanksgiving travel tips</b> District staff on camera.</p>
+            </li>
+
+            <li class="work__item">
+              <div class="reel__frame">
+                <video data-reel poster="assets/video/txdot-pedestrian-night-poster.jpg"
+                       muted loop playsinline preload="none"
+                       aria-label="TxDOT night pedestrian safety reel. Dark roadway footage captioned the most dangerous time to walk in Texas is right now.">
+                  <source src="assets/video/txdot-pedestrian-night.mp4" type="video/mp4">
+                </video>
+                <button class="reel__sound" type="button" data-reel-sound aria-pressed="false" aria-label="Turn sound on for this reel">
+                  <i class="ph ph-speaker-simple-x" aria-hidden="true" data-reel-sound-icon></i>
+                </button>
+              </div>
+              <p class="work__cap"><b>Pedestrian safety after the time change</b> Built around state crash data.</p>
+            </li>
+
+            <li class="work__item">
+              <div class="reel__frame">
+                <video data-reel poster="assets/video/txdot-hiring-engineering-poster.jpg"
+                       muted loop playsinline preload="none"
+                       aria-label="TxDOT engineering hiring reel. A skid steer works a dirt site under the caption TxDOT is hiring engineering grads.">
+                  <source src="assets/video/txdot-hiring-engineering.mp4" type="video/mp4">
+                </video>
+                <button class="reel__sound" type="button" data-reel-sound aria-pressed="false" aria-label="Turn sound on for this reel">
+                  <i class="ph ph-speaker-simple-x" aria-hidden="true" data-reel-sound-icon></i>
+                </button>
+              </div>
+              <p class="work__cap"><b>Engineering Assistant I openings</b> Hiring post.</p>
+            </li>
+
+            <li class="work__item">
+              <div class="reel__frame">
+                <video data-reel poster="assets/video/txdot-keeping-texas-moving-poster.jpg"
+                       muted loop playsinline preload="none"
+                       aria-label="TxDOT construction reel. An excavator works a site under the caption Keeping Texas moving.">
+                  <source src="assets/video/txdot-keeping-texas-moving.mp4" type="video/mp4">
+                </video>
+                <button class="reel__sound" type="button" data-reel-sound aria-pressed="false" aria-label="Turn sound on for this reel">
+                  <i class="ph ph-speaker-simple-x" aria-hidden="true" data-reel-sound-icon></i>
+                </button>
+              </div>
+              <p class="work__cap"><b>Construction reel</b> In a trend format.</p>
+            </li>
+          </ul>
+        </section>
+
+        <section class="client__part">
+          <h4 class="client__label">Strategy</h4>
+          <div class="cs__steps">
+            <div class="step">
+              <h5>What I do</h5>
+              <p>I manage official communications on Facebook, Instagram and X through Hootsuite, tracking
+                8 campaigns across 8 South Texas counties. I write, shoot, edit and post the video.</p>
+            </div>
+            <div class="step">
+              <h5>The audit</h5>
+              <p>I started a social media audit nobody asked for, covering 172 posts and 592K+ impressions
+                measured against national DOT standards. District PIO leadership adopted the content mix and
+                cadence recommendations at zero added cost.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="client__part">
+          <h4 class="client__label">Results and impact</h4>
+          <ul class="results">
+            <li><b class="mono">6M+</b><span>views and 91,000+ engagements from 36+ Facebook videos, including one reel past 1M+</span></li>
+            <li><b class="mono">88%</b><span>of views came from people who do not follow the page</span></li>
+            <li><b class="mono">17,000+</b><span>new Facebook followers, and Instagram from 200 to 600+, with no ad spend</span></li>
+          </ul>
+        </section>
+
+        <!-- TESTIMONIAL SLOT. Nothing renders while this is a comment.
+             To add one, uncomment and fill in:
+        <figure class="quote">
+          <blockquote><p>Quote text goes here.</p></blockquote>
+          <figcaption><b>Name</b> Title, TxDOT Pharr District</figcaption>
+        </figure>
+        -->
+
+      </div>
+    </div>
+  </article>
+
+  <!-- ============== 2. JDG Jewelers ============== -->
+  <article class="client" id="client-jdg">
+    <div class="wrap">
+      <div class="client__card">
+
+        <header class="client__head">
+          <h3 class="client__name">JDG Jewelers</h3>
+          <p class="client__role">Business Strategy &amp; Growth Intern, Mission Ready Program</p>
+          <p class="client__dates mono">Jun 2026 to Aug 2026</p>
+        </header>
+        <p class="client__summary">
+          A summer of strategy work for a family jewelry store: a campaign rebrand, then an audit of
+          where the ad money was actually going.
+        </p>
+
+        <!-- 2a. Golden Summer Event -->
+        <section class="sub" id="cs-jdg-golden-summer">
+          <header class="sub__head">
+            <h4 class="sub__title">The Golden Summer Event</h4>
+            <p class="sub__meta mono">Campaign rebrand</p>
+          </header>
+
+          <div class="cs__steps">
+            <div class="step">
+              <h5>Challenge</h5>
+              <p>JDG's messaging led with discounts, which worked against the premium positioning ownership
+                wanted for the end of summer.</p>
+            </div>
+            <div class="step">
+              <h5>Approach</h5>
+              <p>I audited 160+ social posts and benchmarked 4 competitors and 500+ customer reviews for gaps
+                in pricing, digital presence and service. Then I rebranded the end-of-summer sale into the
+                Golden Summer Event, with a tiered promotional structure, a channel plan and print collateral.</p>
+            </div>
+            <div class="step">
+              <h5>Outcome</h5>
+              <p>The event launched, and the messaging moved from discount-first to a premium, trust-first
+                position. The collateral below is the campaign as it shipped.</p>
+            </div>
+          </div>
+
+          <h5 class="client__label client__label--sub">The work</h5>
+          <ul class="work work--tight" aria-label="Golden Summer Event collateral">
+            <li class="work__item">
+              <button class="sheet__btn" type="button" data-lightbox
+                      data-full="assets/img/jdg-bridal-set.jpg"
+                      data-caption="Golden Summer Event, bridal and engagement graphic.">
+                <img src="assets/img/jdg-bridal-set-sm.jpg" width="700" height="1244" loading="lazy" decoding="async"
+                     alt="Campaign graphic showing a diamond bridal ring set above the headline Diamonds are a girl's best friend.">
+              </button>
+              <p class="work__cap">Bridal and engagement set.</p>
+            </li>
+            <li class="work__item">
+              <button class="sheet__btn" type="button" data-lightbox
+                      data-full="assets/img/jdg-tiered-discounts.jpg"
+                      data-caption="Golden Summer Event, the tiered promotional structure as one graphic: 20, 30, 40 and 50 percent by product category.">
+                <img src="assets/img/jdg-tiered-discounts-sm.jpg" width="700" height="875" loading="lazy" decoding="async"
+                     alt="Campaign graphic with four panels breaking down 20, 30, 40 and 50 percent discount tiers by product category.">
+              </button>
+              <p class="work__cap">The tiered structure, by product category.</p>
+            </li>
+            <li class="work__item">
+              <button class="sheet__btn" type="button" data-lightbox
+                      data-full="assets/img/jdg-product-spread.jpg"
+                      data-caption="Golden Summer Event, product spread carrying the full campaign window, July 20 to August 16.">
+                <img src="assets/img/jdg-product-spread-sm.jpg" width="700" height="875" loading="lazy" decoding="async"
+                     alt="Campaign graphic with layered gold necklaces and hoop earrings on cream silk, showing the campaign dates July 20 to August 16.">
+              </button>
+              <p class="work__cap">Product spread with the campaign window.</p>
+            </li>
+            <li class="work__item">
+              <button class="sheet__btn" type="button" data-lightbox
+                      data-full="assets/img/jdg-ring-collection.jpg"
+                      data-caption="Golden Summer Event, ring collection spread across bands, stacks and engagement settings.">
+                <img src="assets/img/jdg-ring-collection-sm.jpg" width="700" height="875" loading="lazy" decoding="async"
+                     alt="Campaign graphic showing six ring styles in a grid, including bands, stacked rings and engagement settings.">
+              </button>
+              <p class="work__cap">Ring collection, six styles.</p>
+            </li>
+            <li class="work__item">
+              <button class="sheet__btn" type="button" data-lightbox
+                      data-full="assets/img/jdg-mens-band.jpg"
+                      data-caption="Golden Summer Event, men's diamond band on a dark ground, set apart from the cream palette used across the rest of the campaign.">
+                <img src="assets/img/jdg-mens-band-sm.jpg" width="700" height="1244" loading="lazy" decoding="async"
+                     alt="Campaign graphic showing a men's gold and diamond band on a dark brown background, headline Diamond bands for him.">
+              </button>
+              <p class="work__cap">Men's band, in a deliberately darker palette.</p>
+            </li>
+            <li class="work__item">
+              <button class="sheet__btn" type="button" data-lightbox
+                      data-full="assets/img/jdg-bracelet-black.jpg"
+                      data-caption="Golden Summer Event, bracelet variation on black, the higher contrast cut of the same layout.">
+                <img src="assets/img/jdg-bracelet-black-sm.jpg" width="700" height="1244" loading="lazy" decoding="async"
+                     alt="Campaign graphic showing a gold and diamond bracelet on a black background with the luxury jewelry headline.">
+              </button>
+              <p class="work__cap">Bracelet variation on black.</p>
+            </li>
+            <li class="work__item">
+              <button class="sheet__btn" type="button" data-lightbox
+                      data-full="assets/img/jdg-hero-chain.jpg"
+                      data-caption="Golden Summer Event, chain graphic carrying the strikethrough price treatment used across the campaign.">
+                <img src="assets/img/jdg-hero-chain-sm.jpg" width="700" height="1244" loading="lazy" decoding="async"
+                     alt="Campaign graphic showing a gold chain necklace on cream silk with a strikethrough price and up to 65 percent off.">
+              </button>
+              <p class="work__cap">Chain graphic with the strikethrough price treatment.</p>
+            </li>
+            <li class="work__item">
+              <button class="sheet__btn" type="button" data-lightbox
+                      data-full="assets/img/jdg-word-search.jpg"
+                      data-caption="Golden Summer Event, a branded print activity page with the store mascot, made for in store rather than paid placement.">
+                <img src="assets/img/jdg-word-search-sm.jpg" width="700" height="875" loading="lazy" decoding="async"
+                     alt="Printed activity page titled Mr. JDG Word Search, with a letter grid, jewelry themed words and a cartoon diamond mascot.">
+              </button>
+              <p class="work__cap">Mr. JDG word search, for in store.</p>
+            </li>
+          </ul>
+        </section>
+
+        <!-- 2b. Meta ad audit -->
+        <section class="sub" id="cs-jdg-audit">
+          <header class="sub__head">
+            <h4 class="sub__title">Finding the 92% in an $8,000+ ad budget</h4>
+            <p class="sub__meta mono">Meta ad audit, pro bono, 2026</p>
+          </header>
+
+          <div class="cs__steps">
+            <div class="step">
+              <h5>Challenge</h5>
+              <p>JDG was running Meta ads without a clear read on whether the spend was driving sales.</p>
+            </div>
+            <div class="step">
+              <h5>Approach</h5>
+              <p>I audited 116 Meta ads, sorted each one by objective, and traced spend against measurable
+                outcomes.</p>
+            </div>
+            <div class="step">
+              <h5>Findings</h5>
+              <p>92% of an $8,000+ budget, about $7,400, was going to engagement-objective ads producing likes
+                and clicks with no measurable sales.</p>
+            </div>
+            <div class="step">
+              <h5>Outcome</h5>
+              <p>I built a plan to redirect that spend toward conversion campaigns and presented it to the owner.</p>
+            </div>
+          </div>
+
+          <h5 class="client__label client__label--sub">Results and impact</h5>
+          <figure class="alloc">
+            <figcaption>Where the ad budget was going</figcaption>
+            <div class="alloc__bar" role="img"
+                 aria-label="Ad budget split: 92 percent, about 7,400 dollars, on engagement-objective ads; 8 percent, about 600 dollars, on conversion-objective ads.">
+              <span class="alloc__seg alloc__seg--waste" style="flex:92"></span>
+              <span class="alloc__seg alloc__seg--good" style="flex:8"></span>
+            </div>
+            <ul class="alloc__key">
+              <li><span class="key key--waste" aria-hidden="true"></span> Engagement objective <b class="mono">$7,400</b></li>
+              <li><span class="key key--good" aria-hidden="true"></span> Conversion objective <b class="mono">$600</b></li>
+            </ul>
+          </figure>
+        </section>
+
+        <!-- TESTIMONIAL SLOT. Nothing renders while this is a comment.
+             To add one, uncomment and fill in:
+        <figure class="quote">
+          <blockquote><p>Quote text goes here.</p></blockquote>
+          <figcaption><b>Name</b> Owner, JDG Jewelers</figcaption>
+        </figure>
+        -->
+
+      </div>
+    </div>
+  </article>
+
+  <!-- ============== 3. FBLA Collegiate National ============== -->
+  <article class="client" id="client-fbla-national">
+    <div class="wrap">
+      <div class="client__card">
+
+        <header class="client__head">
+          <h3 class="client__name">FBLA Collegiate National</h3>
+          <p class="client__role">National Collegiate Vice President of Communications</p>
+          <p class="client__dates mono">Jul 2026 to present</p>
+        </header>
+        <p class="client__summary">
+          I run the national collegiate social calendar and design what goes out on it.
+        </p>
+
+        <section class="client__part">
+          <h4 class="client__label">The work</h4>
+          <ul class="work" id="gfx-fbla-national" aria-label="FBLA Collegiate National design">
+            <li class="work__item">
+              <div class="carousel" data-carousel>
+                <ul class="carousel__track" tabindex="0" aria-label="NFLC weekend lineup carousel, 5 slides">
+                  <li class="carousel__slide">
+                    <button class="sheet__btn" type="button" data-lightbox
+                            data-full="assets/img/fbla-nflc-carousel-1.jpg"
+                            data-caption="NFLC weekend carousel, slide 1 of 5. Your Collegiate weekend at NFLC, Washington D.C., November 5 to 7.">
+                      <img src="assets/img/fbla-nflc-carousel-1-sm.jpg" width="480" height="640" loading="lazy" decoding="async"
+                           alt="Paper cut style graphic reading Your Collegiate weekend at NFLC, Washington D.C., November 5 to 7, over an illustrated Capitol dome.">
+                    </button>
+                  </li>
+                  <li class="carousel__slide">
+                    <button class="sheet__btn" type="button" data-lightbox
+                            data-full="assets/img/fbla-nflc-carousel-2.jpg"
+                            data-caption="NFLC weekend carousel, slide 2 of 5. Thursday November 5, Collegiate Social at the Churchill Hotel.">
+                      <img src="assets/img/fbla-nflc-carousel-2-sm.jpg" width="480" height="640" loading="lazy" decoding="async"
+                           alt="Carousel slide for Thursday November 5, Collegiate Social, 9:30 to 11:00 PM at Kalorama East, Churchill Hotel.">
+                    </button>
+                  </li>
+                  <li class="carousel__slide">
+                    <button class="sheet__btn" type="button" data-lightbox
+                            data-full="assets/img/fbla-nflc-carousel-3.jpg"
+                            data-caption="NFLC weekend carousel, slide 3 of 5. Friday November 6, Collegiate Business Day with Georgetown panels and embassy tours.">
+                      <img src="assets/img/fbla-nflc-carousel-3-sm.jpg" width="480" height="640" loading="lazy" decoding="async"
+                           alt="Carousel slide for Friday November 6, Collegiate Business Day, 9:00 AM to 3:00 PM, with Georgetown panels and embassy tours.">
+                    </button>
+                  </li>
+                  <li class="carousel__slide">
+                    <button class="sheet__btn" type="button" data-lightbox
+                            data-full="assets/img/fbla-nflc-carousel-4.jpg"
+                            data-caption="NFLC weekend carousel, slide 4 of 5. Saturday November 7, a morning schedule from Battle of the Regions to the Collegiate Swap.">
+                      <img src="assets/img/fbla-nflc-carousel-4-sm.jpg" width="480" height="640" loading="lazy" decoding="async"
+                           alt="Carousel slide for Saturday November 7 listing Battle of the Regions, a headshot booth, the Collegiate Service Power Hour and the Collegiate Swap.">
+                    </button>
+                  </li>
+                  <li class="carousel__slide">
+                    <button class="sheet__btn" type="button" data-lightbox
+                            data-full="assets/img/fbla-nflc-carousel-5.jpg"
+                            data-caption="NFLC weekend carousel, slide 5 of 5. Save this so you do not miss a thing. See you in D.C.">
+                      <img src="assets/img/fbla-nflc-carousel-5-sm.jpg" width="480" height="640" loading="lazy" decoding="async"
+                           alt="Closing carousel slide reading Save this so you don't miss a thing, See you in D.C., over the Washington Monument at sunset.">
+                    </button>
+                  </li>
+                </ul>
+                <button class="carousel__btn carousel__btn--prev iconbtn iconbtn--bordered" type="button" data-car-prev aria-label="Previous slide">
+                  <i class="ph ph-caret-left" aria-hidden="true"></i>
+                </button>
+                <button class="carousel__btn carousel__btn--next iconbtn iconbtn--bordered" type="button" data-car-next aria-label="Next slide">
+                  <i class="ph ph-caret-right" aria-hidden="true"></i>
+                </button>
+                <p class="carousel__count mono" aria-hidden="true"><span data-car-i>1</span>/5</p>
+              </div>
+              <p class="work__cap"><b>NFLC weekend lineup</b> A five slide carousel for the National Fall Leadership Conference in Washington D.C., in a paper cut style.</p>
+            </li>
+
+            <li class="work__item">
+              <div class="carousel" data-carousel>
+                <ul class="carousel__track" tabindex="0" aria-label="Champion Chapter carousel, 3 slides">
+                  <li class="carousel__slide">
+                    <button class="sheet__btn" type="button" data-lightbox
+                            data-full="assets/img/fbla-champion-chapter-1.jpg"
+                            data-caption="Champion Chapter Season 2 carousel, slide 1 of 3. Shaping Success.">
+                      <img src="assets/img/fbla-champion-chapter-1-sm.jpg" width="480" height="600" loading="lazy" decoding="async"
+                           alt="Graphic reading Collegiate Champion Chapter, Shaping Success, Season 2, with a member raising a fist against a large gold numeral two.">
+                    </button>
+                  </li>
+                  <li class="carousel__slide">
+                    <button class="sheet__btn" type="button" data-lightbox
+                            data-full="assets/img/fbla-champion-chapter-2.jpg"
+                            data-caption="Champion Chapter Season 2 carousel, slide 2 of 3. How it works: complete, submit, earn.">
+                      <img src="assets/img/fbla-champion-chapter-2-sm.jpg" width="480" height="600" loading="lazy" decoding="async"
+                           alt="Carousel slide titled How it works, with three numbered steps: complete activities, submit them in FBLA Connect, earn chapter points.">
+                    </button>
+                  </li>
+                  <li class="carousel__slide">
+                    <button class="sheet__btn" type="button" data-lightbox
+                            data-full="assets/img/fbla-champion-chapter-3.jpg"
+                            data-caption="Champion Chapter Season 2 carousel, slide 3 of 3. Earn chapter points for higher statuses, open until November 5.">
+                      <img src="assets/img/fbla-champion-chapter-3-sm.jpg" width="480" height="600" loading="lazy" decoding="async"
+                           alt="Carousel slide reading Earn chapter points for higher statuses, open until November 5, with a Submit now button over a group photo.">
+                    </button>
+                  </li>
+                </ul>
+                <button class="carousel__btn carousel__btn--prev iconbtn iconbtn--bordered" type="button" data-car-prev aria-label="Previous slide">
+                  <i class="ph ph-caret-left" aria-hidden="true"></i>
+                </button>
+                <button class="carousel__btn carousel__btn--next iconbtn iconbtn--bordered" type="button" data-car-next aria-label="Next slide">
+                  <i class="ph ph-caret-right" aria-hidden="true"></i>
+                </button>
+                <p class="carousel__count mono" aria-hidden="true"><span data-car-i>1</span>/3</p>
+              </div>
+              <p class="work__cap"><b>Champion Chapter, Season 2</b> A three slide explainer for the national chapter recognition program.</p>
+            </li>
+
+            <li class="work__item">
+              <button class="sheet__btn" type="button" data-lightbox
+                      data-full="assets/img/fbla-nflc-countdown.jpg"
+                      data-caption="NFLC countdown series, two days out, with the National Vice President of Communications on camera.">
+                <img src="assets/img/fbla-nflc-countdown-sm.jpg" width="480" height="640" loading="lazy" decoding="async"
+                     alt="Countdown graphic reading two days until NFLC, with Jesse Pena Jr. in a navy suit beside a large gold numeral two.">
+              </button>
+              <p class="work__cap"><b>NFLC countdown</b> Daily countdown series into the national conference.</p>
+            </li>
+
+            <li class="work__item">
+              <button class="sheet__btn" type="button" data-lightbox
+                      data-full="assets/img/design-fbla-chapter-spotlight.jpg"
+                      data-caption="New Chapter Spotlight, a post format for newly formed FBLA Collegiate chapters.">
+                <img src="assets/img/design-fbla-chapter-spotlight-sm.jpg" width="760" height="760" loading="lazy" decoding="async"
+                     alt="Post graphic titled New Chapter Spotlight welcoming UTRGV Collegiate, with a photo of eight founding officers and three stat tiles.">
+              </button>
+              <p class="work__cap"><b>New Chapter Spotlight</b> A post format for newly formed Collegiate chapters.</p>
+            </li>
+
+            <li class="work__item">
+              <button class="sheet__btn" type="button" data-lightbox
+                      data-full="assets/img/design-fbla-member-spotlight.jpg"
+                      data-caption="Direct Member Spotlight, a monthly series for FBLA members without a local chapter.">
+                <img src="assets/img/design-fbla-member-spotlight-sm.jpg" width="760" height="760" loading="lazy" decoding="async"
+                     alt="Post graphic titled Direct Member Spotlight featuring Jesus Pena Jr. and a pull quote about FBLA giving him a platform.">
+              </button>
+              <p class="work__cap"><b>Direct Member Spotlight</b> A monthly series for members with no chapter near them.</p>
+            </li>
+          </ul>
+        </section>
+
+        <!-- TESTIMONIAL SLOT. Nothing renders while this is a comment.
+             To add one, uncomment and fill in:
+        <figure class="quote">
+          <blockquote><p>Quote text goes here.</p></blockquote>
+          <figcaption><b>Name</b> Title, FBLA Collegiate</figcaption>
+        </figure>
+        -->
+
+      </div>
+    </div>
+  </article>
+
+  <!-- ============== 4. UTRGV FBLA ============== -->
+  <article class="client" id="client-utrgv-fbla">
+    <div class="wrap">
+      <div class="client__card">
+
+        <header class="client__head">
+          <h3 class="client__name">UTRGV FBLA</h3>
+          <p class="client__role">Co-Founder and Executive Vice President</p>
+          <p class="client__dates mono">Jan 2026 to present</p>
+        </header>
+        <p class="client__summary">
+          I co-founded the chapter, and I make everything it publishes.
+        </p>
+
+        <section class="client__part">
+          <h4 class="client__label">The work</h4>
+          <ul class="work" id="gfx-utrgv-fbla" aria-label="UTRGV FBLA video and design">
+            <li class="work__item">
+              <div class="reel__frame">
+                <video data-reel poster="assets/video/fbla-enactus-financial-literacy-poster.jpg"
+                       muted loop playsinline preload="none"
+                       aria-label="UTRGV FBLA and Enactus reel. A speaker in an orange UTRGV sweater addresses a classroom at a financial literacy workshop.">
+                  <source src="assets/video/fbla-enactus-financial-literacy.mp4" type="video/mp4">
+                </video>
+                <button class="reel__sound" type="button" data-reel-sound aria-pressed="false" aria-label="Turn sound on for this reel">
+                  <i class="ph ph-speaker-simple-x" aria-hidden="true" data-reel-sound-icon></i>
+                </button>
+              </div>
+              <p class="work__cap"><b>Financial literacy workshop recap</b> With Enactus, and Jonathan Coody, Senior VP at Rio Bank.</p>
+            </li>
+
+            <li class="work__item">
+              <div class="reel__frame">
+                <video data-reel poster="assets/video/fbla-competitive-events-recap-poster.jpg"
+                       muted loop playsinline preload="none"
+                       aria-label="UTRGV FBLA reel. Chapter members gather in a classroom for a competitive events meeting.">
+                  <source src="assets/video/fbla-competitive-events-recap.mp4" type="video/mp4">
+                </video>
+                <button class="reel__sound" type="button" data-reel-sound aria-pressed="false" aria-label="Turn sound on for this reel">
+                  <i class="ph ph-speaker-simple-x" aria-hidden="true" data-reel-sound-icon></i>
+                </button>
+              </div>
+              <p class="work__cap"><b>Competitive events meeting recap</b></p>
+            </li>
+
+            <li class="work__item">
+              <button class="sheet__btn" type="button" data-lightbox
+                      data-full="assets/img/fbla-vaquero-business-partners.jpg"
+                      data-caption="Vaquero Business Partners recruitment flyer for the chapter's pro bono consulting team.">
+                <img src="assets/img/fbla-vaquero-business-partners-sm.jpg" width="480" height="600" loading="lazy" decoding="async"
+                     alt="Recruitment flyer reading Want real consulting experience, Vaquero Business Partners, now taking applications, with a team photo around a table.">
+              </button>
+              <p class="work__cap"><b>Vaquero Business Partners</b> Recruitment flyer for the consulting team I founded.</p>
+            </li>
+
+            <li class="work__item">
+              <button class="sheet__btn" type="button" data-lightbox
+                      data-full="assets/img/fbla-rgv-review-cover.jpg"
+                      data-caption="RGV Review, the chapter magazine, Issue 01 cover.">
+                <img src="assets/img/fbla-rgv-review-cover-sm.jpg" width="480" height="621" loading="lazy" decoding="async"
+                     alt="Magazine cover reading RGV Review, first issue August to September 2026, with cover lines The work you didn't see and Meet all 18 of us.">
+              </button>
+              <p class="work__cap"><b>RGV Review, Issue 01</b> Cover for the chapter magazine.</p>
+            </li>
+
+            <li class="work__item">
+              <button class="sheet__btn" type="button" data-lightbox
+                      data-full="assets/img/fbla-mcallen-edc-career-talk.jpg"
+                      data-caption="Career talk flyer with McAllen EDC leadership, November 5.">
+                <img src="assets/img/fbla-mcallen-edc-career-talk-sm.jpg" width="480" height="600" loading="lazy" decoding="async"
+                     alt="Event flyer reading Career Talk with McAllen EDC, featuring Elizabeth Suarez and Ralph Garcia with date, time and room details.">
+              </button>
+              <p class="work__cap"><b>Career talk</b> Event flyer for a session with McAllen EDC leadership.</p>
+            </li>
+
+            <li class="work__item">
+              <button class="sheet__btn" type="button" data-lightbox
+                      data-full="assets/img/fbla-compete-flyer.jpg"
+                      data-caption="Competitive events meeting flyer, October 22.">
+                <img src="assets/img/fbla-compete-flyer-sm.jpg" width="480" height="621" loading="lazy" decoding="async"
+                     alt="Event flyer with the word Compete in large type over a photo of five members in suits, with meeting date, time and room details.">
+              </button>
+              <p class="work__cap"><b>Compete</b> Flyer for the competitive events meeting.</p>
+            </li>
+          </ul>
+        </section>
+
+        <!-- TESTIMONIAL SLOT. Nothing renders while this is a comment.
+             To add one, uncomment and fill in:
+        <figure class="quote">
+          <blockquote><p>Quote text goes here.</p></blockquote>
+          <figcaption><b>Name</b> Title, UTRGV FBLA</figcaption>
+        </figure>
+        -->
+
+      </div>
+    </div>
+  </article>
+
+  <!-- ============== 5. UTRGV Student Government ============== -->
+  <article class="client client--compact" id="client-sga">
+    <div class="wrap">
+      <div class="client__card">
+
+        <header class="client__head">
+          <h3 class="client__name">UTRGV Student Government</h3>
+          <p class="client__role">Financial Affairs Committee Chairman, Senator At-Large</p>
+          <p class="client__dates mono">Aug 2025 to present</p>
+        </header>
+        <p class="client__summary">
+          Campaign design for my own run for Senator At-Large, and for the ticket I ran on.
+        </p>
+
+        <section class="client__part">
+          <h4 class="client__label">The work</h4>
+          <ul class="work" id="gfx-sga" aria-label="UTRGV Student Government campaign design">
+            <li class="work__item">
+              <button class="sheet__btn" type="button" data-lightbox
+                      data-full="assets/img/design-sga-invest-your-vote-solo.jpg"
+                      data-caption="Invest Your Vote, solo campaign flyer for the 2026 to 2027 UTRGV Student Government election, with the full endorsement lockup.">
+                <img src="assets/img/design-sga-invest-your-vote-solo-sm.jpg" width="760" height="1013" loading="lazy" decoding="async"
+                     alt="Campaign flyer reading Invest Your Vote for Jesus Jesse Pena, Edinburg Senator At-Large, with endorsement logos from ALPFA, ITSA, Enactus, CEO, IASA and IMA.">
+              </button>
+              <p class="work__cap"><b>Invest Your Vote</b> Solo flyer with the full endorsement lockup.</p>
+            </li>
+            <li class="work__item">
+              <button class="sheet__btn" type="button" data-lightbox
+                      data-full="assets/img/design-sga-invest-your-vote-joint.jpg"
+                      data-caption="Invest Your Vote, joint campaign flyer with Ruth Jara for the 2026 to 2027 UTRGV Student Government election.">
+                <img src="assets/img/design-sga-invest-your-vote-joint-sm.jpg" width="760" height="1013" loading="lazy" decoding="async"
+                     alt="Joint campaign flyer reading Invest Your Vote featuring Ruth Jara and Jesus Jesse Pena in formal wear against a navy and gold layout.">
+              </button>
+              <p class="work__cap"><b>Invest Your Vote</b> Joint flyer with Ruth Jara, same lockup across a two candidate ticket.</p>
+            </li>
+          </ul>
+        </section>
+
+        <!-- TESTIMONIAL SLOT. Nothing renders while this is a comment.
+             To add one, uncomment and fill in:
+        <figure class="quote">
+          <blockquote><p>Quote text goes here.</p></blockquote>
+          <figcaption><b>Name</b> Title, UTRGV Student Government</figcaption>
+        </figure>
+        -->
+
+      </div>
+    </div>
+  </article>
+
+  <!-- ============== closing CTA ============== -->
   <div class="wrap">
-    <ul class="reels reels--lead" aria-label="Most viewed reel">
-      <li class="reel reel--feature">
-        <div class="reel__frame">
-          <video data-reel poster="assets/video/txdot-1m-reel-poster.jpg"
-                 muted loop playsinline preload="none"
-                 aria-label="TxDOT hiring reel. A worker in a hard hat and high visibility vest pushes open a door, captioned We are hiring.">
-            <source src="assets/video/txdot-1m-reel.mp4" type="video/mp4">
-          </video>
-          <button class="reel__sound" type="button" data-reel-sound aria-pressed="false" aria-label="Turn sound on for this reel">
-            <i class="ph ph-speaker-simple-x" aria-hidden="true" data-reel-sound-icon></i>
-          </button>
-        </div>
-        <div class="reel__cap">
-          <p class="reel__client">TxDOT Pharr District</p>
-          <p class="reel__text">Hiring post in a trend format. 1M+ views.</p>
-        </div>
-      </li>
-    </ul>
-
-    <ul class="reels" aria-label="Short form video work">
-      <li class="reel">
-        <div class="reel__frame">
-          <video data-reel poster="assets/video/txdot-pedestrian-street-team-poster.jpg"
-                 muted loop playsinline preload="none"
-                 aria-label="TxDOT pedestrian safety reel. A street team stands by a roadway in the rain, captioned eighteen pedestrians were killed in the Rio Grande Valley last year.">
-            <source src="assets/video/txdot-pedestrian-street-team.mp4" type="video/mp4">
-          </video>
-          <button class="reel__sound" type="button" data-reel-sound aria-pressed="false" aria-label="Turn sound on for this reel">
-            <i class="ph ph-speaker-simple-x" aria-hidden="true" data-reel-sound-icon></i>
-          </button>
-        </div>
-        <div class="reel__cap">
-          <p class="reel__client">TxDOT Pharr District</p>
-          <p class="reel__text">Pedestrian safety street campaign, filmed in the rain with sign walkers.</p>
-        </div>
-      </li>
-
-      <li class="reel">
-        <div class="reel__frame">
-          <video data-reel poster="assets/video/txdot-thanksgiving-travel-poster.jpg"
-                 muted loop playsinline preload="none"
-                 aria-label="TxDOT Thanksgiving travel reel. A district staff member stands in front of a Texas Department of Transportation sign and a traffic counter.">
-            <source src="assets/video/txdot-thanksgiving-travel.mp4" type="video/mp4">
-          </video>
-          <button class="reel__sound" type="button" data-reel-sound aria-pressed="false" aria-label="Turn sound on for this reel">
-            <i class="ph ph-speaker-simple-x" aria-hidden="true" data-reel-sound-icon></i>
-          </button>
-        </div>
-        <div class="reel__cap">
-          <p class="reel__client">TxDOT Pharr District</p>
-          <p class="reel__text">Thanksgiving travel tips with district staff on camera.</p>
-        </div>
-      </li>
-
-      <li class="reel">
-        <div class="reel__frame">
-          <video data-reel poster="assets/video/txdot-pedestrian-night-poster.jpg"
-                 muted loop playsinline preload="none"
-                 aria-label="TxDOT night pedestrian safety reel. Dark roadway footage captioned the most dangerous time to walk in Texas is right now.">
-            <source src="assets/video/txdot-pedestrian-night.mp4" type="video/mp4">
-          </video>
-          <button class="reel__sound" type="button" data-reel-sound aria-pressed="false" aria-label="Turn sound on for this reel">
-            <i class="ph ph-speaker-simple-x" aria-hidden="true" data-reel-sound-icon></i>
-          </button>
-        </div>
-        <div class="reel__cap">
-          <p class="reel__client">TxDOT Pharr District</p>
-          <p class="reel__text">Pedestrian safety after the time change, built around state crash data.</p>
-        </div>
-      </li>
-
-      <li class="reel">
-        <div class="reel__frame">
-          <video data-reel poster="assets/video/txdot-hiring-engineering-poster.jpg"
-                 muted loop playsinline preload="none"
-                 aria-label="TxDOT engineering hiring reel. A skid steer works a dirt site under the caption TxDOT is hiring engineering grads.">
-            <source src="assets/video/txdot-hiring-engineering.mp4" type="video/mp4">
-          </video>
-          <button class="reel__sound" type="button" data-reel-sound aria-pressed="false" aria-label="Turn sound on for this reel">
-            <i class="ph ph-speaker-simple-x" aria-hidden="true" data-reel-sound-icon></i>
-          </button>
-        </div>
-        <div class="reel__cap">
-          <p class="reel__client">TxDOT Pharr District</p>
-          <p class="reel__text">Hiring post for Engineering Assistant I openings.</p>
-        </div>
-      </li>
-
-      <li class="reel reel--sm">
-        <div class="reel__frame">
-          <video data-reel poster="assets/video/txdot-keeping-texas-moving-poster.jpg"
-                 muted loop playsinline preload="none"
-                 aria-label="TxDOT construction reel. An excavator works a site under the caption Keeping Texas moving.">
-            <source src="assets/video/txdot-keeping-texas-moving.mp4" type="video/mp4">
-          </video>
-          <button class="reel__sound" type="button" data-reel-sound aria-pressed="false" aria-label="Turn sound on for this reel">
-            <i class="ph ph-speaker-simple-x" aria-hidden="true" data-reel-sound-icon></i>
-          </button>
-        </div>
-        <div class="reel__cap">
-          <p class="reel__client">TxDOT Pharr District</p>
-          <p class="reel__text">Construction reel in a trend format.</p>
-        </div>
-      </li>
-
-      <li class="reel">
-        <div class="reel__frame">
-          <video data-reel poster="assets/video/fbla-enactus-financial-literacy-poster.jpg"
-                 muted loop playsinline preload="none"
-                 aria-label="UTRGV FBLA and Enactus reel. A speaker in an orange UTRGV sweater addresses a classroom at a financial literacy workshop.">
-            <source src="assets/video/fbla-enactus-financial-literacy.mp4" type="video/mp4">
-          </video>
-          <button class="reel__sound" type="button" data-reel-sound aria-pressed="false" aria-label="Turn sound on for this reel">
-            <i class="ph ph-speaker-simple-x" aria-hidden="true" data-reel-sound-icon></i>
-          </button>
-        </div>
-        <div class="reel__cap">
-          <p class="reel__client">UTRGV FBLA with Enactus</p>
-          <p class="reel__text">Financial literacy workshop recap with Jonathan Coody, Senior VP at Rio Bank.</p>
-        </div>
-      </li>
-
-      <li class="reel">
-        <div class="reel__frame">
-          <video data-reel poster="assets/video/fbla-competitive-events-recap-poster.jpg"
-                 muted loop playsinline preload="none"
-                 aria-label="UTRGV FBLA reel. Chapter members gather in a classroom for a competitive events meeting.">
-            <source src="assets/video/fbla-competitive-events-recap.mp4" type="video/mp4">
-          </video>
-          <button class="reel__sound" type="button" data-reel-sound aria-pressed="false" aria-label="Turn sound on for this reel">
-            <i class="ph ph-speaker-simple-x" aria-hidden="true" data-reel-sound-icon></i>
-          </button>
-        </div>
-        <div class="reel__cap">
-          <p class="reel__client">UTRGV FBLA</p>
-          <p class="reel__text">Competitive events meeting recap.</p>
-        </div>
-      </li>
-    </ul>
-  </div>
-
-  <!-- ---------------- Campaigns ---------------- -->
-  <div class="wrap group group--spaced">
-    <h3 class="group__title" id="campaigns">Campaigns</h3>
-    <p class="group__sub">Three engagements, with the work and the results together.</p>
-  </div>
-
-  <!-- TxDOT -->
-  <article class="cs" id="cs-txdot">
-    <div class="wrap">
-      <div class="cs__card">
-        <div class="cs__grid">
-          <div class="cs__meta">
-            <p class="cs__client">TxDOT Pharr District</p>
-            <p class="cs__role">Public Information Officer Intern</p>
-            <p class="cs__year mono">Mar 2026 to present</p>
-          </div>
-
-          <div class="cs__body">
-            <h4 class="cs__title">Running social for eight counties</h4>
-
-            <div class="cs__steps">
-              <div class="step">
-                <h5>What I do</h5>
-                <p>I manage official communications on Facebook, Instagram and X through Hootsuite, tracking
-                  8 campaigns across 8 South Texas counties. I write, shoot, edit and post the video.</p>
-              </div>
-              <div class="step">
-                <h5>The audit</h5>
-                <p>I started a social media audit nobody asked for, covering 172 posts and 592K+ impressions
-                  measured against national DOT standards. District PIO leadership adopted the content mix and
-                  cadence recommendations at zero added cost.</p>
-              </div>
-            </div>
-
-            <ul class="results">
-              <li><b class="mono">6M+</b><span>views and 91,000+ engagements from 36+ Facebook videos, including one reel past 1M+</span></li>
-              <li><b class="mono">88%</b><span>of views came from people who do not follow the page</span></li>
-              <li><b class="mono">17,000+</b><span>new Facebook followers, and Instagram from 200 to 600+, with no ad spend</span></li>
-            </ul>
-          </div>
-        </div>
-      </div>
+    <div class="workcta">
+      <h3 class="workcta__title">Let's work together</h3>
+      <p class="workcta__text">
+        If you have social video, a campaign or a brand problem that needs someone who will also
+        check whether it worked, I would like to hear about it.
+      </p>
+      <a class="btn btn--solid" href="#contact">Get in touch</a>
     </div>
-  </article>
-
-  <!-- JDG Golden Summer -->
-  <article class="cs" id="cs-jdg-golden-summer">
-    <div class="wrap">
-      <div class="cs__card">
-        <div class="cs__grid">
-          <div class="cs__meta">
-            <p class="cs__client">JDG Jewelers</p>
-            <p class="cs__role">Business Strategy &amp; Growth Intern, Mission Ready Program</p>
-            <p class="cs__year mono">Jun 2026 to Aug 2026</p>
-          </div>
-
-          <div class="cs__body">
-            <h4 class="cs__title">The Golden Summer Event</h4>
-
-            <div class="cs__steps">
-              <div class="step">
-                <h5>Challenge</h5>
-                <p>JDG's messaging led with discounts, which worked against the premium positioning ownership
-                  wanted for the end of summer.</p>
-              </div>
-              <div class="step">
-                <h5>Approach</h5>
-                <p>I audited 160+ social posts and benchmarked 4 competitors and 500+ customer reviews for gaps
-                  in pricing, digital presence and service. Then I rebranded the end-of-summer sale into the
-                  Golden Summer Event, with a tiered promotional structure, a channel plan and print collateral.</p>
-              </div>
-              <div class="step">
-                <h5>Outcome</h5>
-                <p>The event launched, and the messaging moved from discount-first to a premium, trust-first
-                  position. The collateral below is the campaign as it shipped.</p>
-              </div>
-            </div>
-
-            <ul class="sheets sheets--inset" aria-label="Golden Summer Event collateral">
-              <li class="sheet">
-                <button class="sheet__btn" type="button" data-lightbox
-                        data-full="assets/img/jdg-bridal-set.jpg"
-                        data-caption="Golden Summer Event, bridal and engagement graphic.">
-                  <img src="assets/img/jdg-bridal-set-sm.jpg" width="700" height="1244" loading="lazy" decoding="async"
-                       alt="Campaign graphic showing a diamond bridal ring set above the headline Diamonds are a girl's best friend.">
-                </button>
-                <p class="sheet__cap">Bridal and engagement set.</p>
-              </li>
-              <li class="sheet">
-                <button class="sheet__btn" type="button" data-lightbox
-                        data-full="assets/img/jdg-tiered-discounts.jpg"
-                        data-caption="Golden Summer Event, the tiered promotional structure as one graphic: 20, 30, 40 and 50 percent by product category.">
-                  <img src="assets/img/jdg-tiered-discounts-sm.jpg" width="700" height="875" loading="lazy" decoding="async"
-                       alt="Campaign graphic with four panels breaking down 20, 30, 40 and 50 percent discount tiers by product category.">
-                </button>
-                <p class="sheet__cap">The tiered structure, by product category.</p>
-              </li>
-              <li class="sheet">
-                <button class="sheet__btn" type="button" data-lightbox
-                        data-full="assets/img/jdg-product-spread.jpg"
-                        data-caption="Golden Summer Event, product spread carrying the full campaign window, July 20 to August 16.">
-                  <img src="assets/img/jdg-product-spread-sm.jpg" width="700" height="875" loading="lazy" decoding="async"
-                       alt="Campaign graphic with layered gold necklaces and hoop earrings on cream silk, showing the campaign dates July 20 to August 16.">
-                </button>
-                <p class="sheet__cap">Product spread with the campaign window.</p>
-              </li>
-              <li class="sheet">
-                <button class="sheet__btn" type="button" data-lightbox
-                        data-full="assets/img/jdg-ring-collection.jpg"
-                        data-caption="Golden Summer Event, ring collection spread across bands, stacks and engagement settings.">
-                  <img src="assets/img/jdg-ring-collection-sm.jpg" width="700" height="875" loading="lazy" decoding="async"
-                       alt="Campaign graphic showing six ring styles in a grid, including bands, stacked rings and engagement settings.">
-                </button>
-                <p class="sheet__cap">Ring collection, six styles.</p>
-              </li>
-              <li class="sheet">
-                <button class="sheet__btn" type="button" data-lightbox
-                        data-full="assets/img/jdg-mens-band.jpg"
-                        data-caption="Golden Summer Event, men's diamond band on a dark ground, set apart from the cream palette used across the rest of the campaign.">
-                  <img src="assets/img/jdg-mens-band-sm.jpg" width="700" height="1244" loading="lazy" decoding="async"
-                       alt="Campaign graphic showing a men's gold and diamond band on a dark brown background, headline Diamond bands for him.">
-                </button>
-                <p class="sheet__cap">Men's band, in a deliberately darker palette.</p>
-              </li>
-              <li class="sheet">
-                <button class="sheet__btn" type="button" data-lightbox
-                        data-full="assets/img/jdg-bracelet-black.jpg"
-                        data-caption="Golden Summer Event, bracelet variation on black, the higher contrast cut of the same layout.">
-                  <img src="assets/img/jdg-bracelet-black-sm.jpg" width="700" height="1244" loading="lazy" decoding="async"
-                       alt="Campaign graphic showing a gold and diamond bracelet on a black background with the luxury jewelry headline.">
-                </button>
-                <p class="sheet__cap">Bracelet variation on black.</p>
-              </li>
-              <li class="sheet">
-                <button class="sheet__btn" type="button" data-lightbox
-                        data-full="assets/img/jdg-hero-chain.jpg"
-                        data-caption="Golden Summer Event, chain graphic carrying the strikethrough price treatment used across the campaign.">
-                  <img src="assets/img/jdg-hero-chain-sm.jpg" width="700" height="1244" loading="lazy" decoding="async"
-                       alt="Campaign graphic showing a gold chain necklace on cream silk with a strikethrough price and up to 65 percent off.">
-                </button>
-                <p class="sheet__cap">Chain graphic with the strikethrough price treatment.</p>
-              </li>
-              <li class="sheet">
-                <button class="sheet__btn" type="button" data-lightbox
-                        data-full="assets/img/jdg-word-search.jpg"
-                        data-caption="Golden Summer Event, a branded print activity page with the store mascot, made for in store rather than paid placement.">
-                  <img src="assets/img/jdg-word-search-sm.jpg" width="700" height="875" loading="lazy" decoding="async"
-                       alt="Printed activity page titled Mr. JDG Word Search, with a letter grid, jewelry themed words and a cartoon diamond mascot.">
-                </button>
-                <p class="sheet__cap">Mr. JDG word search, for in store.</p>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-  </article>
-
-  <!-- JDG Meta ad audit -->
-  <article class="cs" id="cs-jdg-audit">
-    <div class="wrap">
-      <div class="cs__card">
-        <div class="cs__grid">
-          <div class="cs__meta">
-            <p class="cs__client">JDG Jewelers</p>
-            <p class="cs__role">Meta ad audit, pro bono</p>
-            <p class="cs__year mono">2026</p>
-          </div>
-
-          <div class="cs__body">
-            <h4 class="cs__title">Finding the 92% in an $8,000+ ad budget</h4>
-
-            <div class="cs__steps">
-              <div class="step">
-                <h5>Challenge</h5>
-                <p>JDG was running Meta ads without a clear read on whether the spend was driving sales.</p>
-              </div>
-              <div class="step">
-                <h5>Approach</h5>
-                <p>I audited 116 Meta ads, sorted each one by objective, and traced spend against measurable
-                  outcomes.</p>
-              </div>
-              <div class="step">
-                <h5>Findings</h5>
-                <p>92% of an $8,000+ budget, about $7,400, was going to engagement-objective ads producing likes
-                  and clicks with no measurable sales.</p>
-              </div>
-              <div class="step">
-                <h5>Outcome</h5>
-                <p>I built a plan to redirect that spend toward conversion campaigns and presented it to the owner.</p>
-              </div>
-            </div>
-
-            <figure class="alloc">
-              <figcaption>Where the ad budget was going</figcaption>
-              <div class="alloc__bar" role="img"
-                   aria-label="Ad budget split: 92 percent, about 7,400 dollars, on engagement-objective ads; 8 percent, about 600 dollars, on conversion-objective ads.">
-                <span class="alloc__seg alloc__seg--waste" style="flex:92"></span>
-                <span class="alloc__seg alloc__seg--good" style="flex:8"></span>
-              </div>
-              <ul class="alloc__key">
-                <li><span class="key key--waste" aria-hidden="true"></span> Engagement objective <b class="mono">$7,400</b></li>
-                <li><span class="key key--good" aria-hidden="true"></span> Conversion objective <b class="mono">$600</b></li>
-              </ul>
-            </figure>
-          </div>
-        </div>
-      </div>
-    </div>
-  </article>
-
-  <!-- ---------------- Graphics and flyers ---------------- -->
-  <div class="wrap group group--spaced">
-    <h3 class="group__title" id="graphics">Graphics and flyers</h3>
-    <p class="group__sub">Designed by me, grouped by who they were for. Select any piece to see it full size.</p>
-  </div>
-
-  <!-- FBLA National -->
-  <div class="wrap gfx-group" id="gfx-fbla-national">
-    <h4 class="gfx-group__title">FBLA Collegiate National</h4>
-    <ul class="gfx">
-      <li class="gfx__item gfx__item--wide">
-        <div class="carousel" data-carousel>
-          <ul class="carousel__track" tabindex="0" aria-label="NFLC weekend lineup carousel, 5 slides">
-            <li class="carousel__slide">
-              <button class="sheet__btn" type="button" data-lightbox
-                      data-full="assets/img/fbla-nflc-carousel-1.jpg"
-                      data-caption="NFLC weekend carousel, slide 1 of 5. Your Collegiate weekend at NFLC, Washington D.C., November 5 to 7.">
-                <img src="assets/img/fbla-nflc-carousel-1-sm.jpg" width="480" height="640" loading="lazy" decoding="async"
-                     alt="Paper cut style graphic reading Your Collegiate weekend at NFLC, Washington D.C., November 5 to 7, over an illustrated Capitol dome.">
-              </button>
-            </li>
-            <li class="carousel__slide">
-              <button class="sheet__btn" type="button" data-lightbox
-                      data-full="assets/img/fbla-nflc-carousel-2.jpg"
-                      data-caption="NFLC weekend carousel, slide 2 of 5. Thursday November 5, Collegiate Social at the Churchill Hotel.">
-                <img src="assets/img/fbla-nflc-carousel-2-sm.jpg" width="480" height="640" loading="lazy" decoding="async"
-                     alt="Carousel slide for Thursday November 5, Collegiate Social, 9:30 to 11:00 PM at Kalorama East, Churchill Hotel.">
-              </button>
-            </li>
-            <li class="carousel__slide">
-              <button class="sheet__btn" type="button" data-lightbox
-                      data-full="assets/img/fbla-nflc-carousel-3.jpg"
-                      data-caption="NFLC weekend carousel, slide 3 of 5. Friday November 6, Collegiate Business Day with Georgetown panels and embassy tours.">
-                <img src="assets/img/fbla-nflc-carousel-3-sm.jpg" width="480" height="640" loading="lazy" decoding="async"
-                     alt="Carousel slide for Friday November 6, Collegiate Business Day, 9:00 AM to 3:00 PM, with Georgetown panels and embassy tours.">
-              </button>
-            </li>
-            <li class="carousel__slide">
-              <button class="sheet__btn" type="button" data-lightbox
-                      data-full="assets/img/fbla-nflc-carousel-4.jpg"
-                      data-caption="NFLC weekend carousel, slide 4 of 5. Saturday November 7, a morning schedule from Battle of the Regions to the Collegiate Swap.">
-                <img src="assets/img/fbla-nflc-carousel-4-sm.jpg" width="480" height="640" loading="lazy" decoding="async"
-                     alt="Carousel slide for Saturday November 7 listing Battle of the Regions, a headshot booth, the Collegiate Service Power Hour and the Collegiate Swap.">
-              </button>
-            </li>
-            <li class="carousel__slide">
-              <button class="sheet__btn" type="button" data-lightbox
-                      data-full="assets/img/fbla-nflc-carousel-5.jpg"
-                      data-caption="NFLC weekend carousel, slide 5 of 5. Save this so you do not miss a thing. See you in D.C.">
-                <img src="assets/img/fbla-nflc-carousel-5-sm.jpg" width="480" height="640" loading="lazy" decoding="async"
-                     alt="Closing carousel slide reading Save this so you don't miss a thing, See you in D.C., over the Washington Monument at sunset.">
-              </button>
-            </li>
-          </ul>
-          <button class="carousel__btn carousel__btn--prev iconbtn iconbtn--bordered" type="button" data-car-prev aria-label="Previous slide">
-            <i class="ph ph-caret-left" aria-hidden="true"></i>
-          </button>
-          <button class="carousel__btn carousel__btn--next iconbtn iconbtn--bordered" type="button" data-car-next aria-label="Next slide">
-            <i class="ph ph-caret-right" aria-hidden="true"></i>
-          </button>
-          <p class="carousel__count mono" aria-hidden="true"><span data-car-i>1</span>/5</p>
-        </div>
-        <p class="gfx__cap"><b>NFLC weekend lineup</b> A five slide carousel for the National Fall Leadership Conference in Washington D.C., in a paper cut style.</p>
-      </li>
-
-      <li class="gfx__item gfx__item--wide">
-        <div class="carousel" data-carousel>
-          <ul class="carousel__track" tabindex="0" aria-label="Champion Chapter carousel, 3 slides">
-            <li class="carousel__slide">
-              <button class="sheet__btn" type="button" data-lightbox
-                      data-full="assets/img/fbla-champion-chapter-1.jpg"
-                      data-caption="Champion Chapter Season 2 carousel, slide 1 of 3. Shaping Success.">
-                <img src="assets/img/fbla-champion-chapter-1-sm.jpg" width="480" height="600" loading="lazy" decoding="async"
-                     alt="Graphic reading Collegiate Champion Chapter, Shaping Success, Season 2, with a member raising a fist against a large gold numeral two.">
-              </button>
-            </li>
-            <li class="carousel__slide">
-              <button class="sheet__btn" type="button" data-lightbox
-                      data-full="assets/img/fbla-champion-chapter-2.jpg"
-                      data-caption="Champion Chapter Season 2 carousel, slide 2 of 3. How it works: complete, submit, earn.">
-                <img src="assets/img/fbla-champion-chapter-2-sm.jpg" width="480" height="600" loading="lazy" decoding="async"
-                     alt="Carousel slide titled How it works, with three numbered steps: complete activities, submit them in FBLA Connect, earn chapter points.">
-              </button>
-            </li>
-            <li class="carousel__slide">
-              <button class="sheet__btn" type="button" data-lightbox
-                      data-full="assets/img/fbla-champion-chapter-3.jpg"
-                      data-caption="Champion Chapter Season 2 carousel, slide 3 of 3. Earn chapter points for higher statuses, open until November 5.">
-                <img src="assets/img/fbla-champion-chapter-3-sm.jpg" width="480" height="600" loading="lazy" decoding="async"
-                     alt="Carousel slide reading Earn chapter points for higher statuses, open until November 5, with a Submit now button over a group photo.">
-              </button>
-            </li>
-          </ul>
-          <button class="carousel__btn carousel__btn--prev iconbtn iconbtn--bordered" type="button" data-car-prev aria-label="Previous slide">
-            <i class="ph ph-caret-left" aria-hidden="true"></i>
-          </button>
-          <button class="carousel__btn carousel__btn--next iconbtn iconbtn--bordered" type="button" data-car-next aria-label="Next slide">
-            <i class="ph ph-caret-right" aria-hidden="true"></i>
-          </button>
-          <p class="carousel__count mono" aria-hidden="true"><span data-car-i>1</span>/3</p>
-        </div>
-        <p class="gfx__cap"><b>Champion Chapter, Season 2</b> A three slide explainer for the national chapter recognition program.</p>
-      </li>
-
-      <li class="gfx__item">
-        <button class="sheet__btn" type="button" data-lightbox
-                data-full="assets/img/fbla-nflc-countdown.jpg"
-                data-caption="NFLC countdown series, two days out, with the National Vice President of Communications on camera.">
-          <img src="assets/img/fbla-nflc-countdown-sm.jpg" width="480" height="640" loading="lazy" decoding="async"
-               alt="Countdown graphic reading two days until NFLC, with Jesse Pena Jr. in a navy suit beside a large gold numeral two.">
-        </button>
-        <p class="gfx__cap"><b>NFLC countdown</b> Daily countdown series into the national conference.</p>
-      </li>
-
-      <li class="gfx__item">
-        <button class="sheet__btn" type="button" data-lightbox
-                data-full="assets/img/design-fbla-chapter-spotlight.jpg"
-                data-caption="New Chapter Spotlight, a post format for newly formed FBLA Collegiate chapters.">
-          <img src="assets/img/design-fbla-chapter-spotlight-sm.jpg" width="760" height="760" loading="lazy" decoding="async"
-               alt="Post graphic titled New Chapter Spotlight welcoming UTRGV Collegiate, with a photo of eight founding officers and three stat tiles.">
-        </button>
-        <p class="gfx__cap"><b>New Chapter Spotlight</b> A post format for newly formed Collegiate chapters.</p>
-      </li>
-
-      <li class="gfx__item">
-        <button class="sheet__btn" type="button" data-lightbox
-                data-full="assets/img/design-fbla-member-spotlight.jpg"
-                data-caption="Direct Member Spotlight, a monthly series for FBLA members without a local chapter.">
-          <img src="assets/img/design-fbla-member-spotlight-sm.jpg" width="760" height="760" loading="lazy" decoding="async"
-               alt="Post graphic titled Direct Member Spotlight featuring Jesus Pena Jr. and a pull quote about FBLA giving him a platform.">
-        </button>
-        <p class="gfx__cap"><b>Direct Member Spotlight</b> A monthly series for members with no chapter near them.</p>
-      </li>
-    </ul>
-  </div>
-
-  <!-- UTRGV FBLA -->
-  <div class="wrap gfx-group" id="gfx-utrgv-fbla">
-    <h4 class="gfx-group__title">UTRGV FBLA</h4>
-    <ul class="gfx">
-      <li class="gfx__item">
-        <button class="sheet__btn" type="button" data-lightbox
-                data-full="assets/img/fbla-rgv-review-cover.jpg"
-                data-caption="RGV Review, the chapter magazine, Issue 01 cover.">
-          <img src="assets/img/fbla-rgv-review-cover-sm.jpg" width="480" height="621" loading="lazy" decoding="async"
-               alt="Magazine cover reading RGV Review, first issue August to September 2026, with cover lines The work you didn't see and Meet all 18 of us.">
-        </button>
-        <p class="gfx__cap"><b>RGV Review, Issue 01</b> Cover for the chapter magazine.</p>
-      </li>
-      <li class="gfx__item">
-        <button class="sheet__btn" type="button" data-lightbox
-                data-full="assets/img/fbla-vaquero-business-partners.jpg"
-                data-caption="Vaquero Business Partners recruitment flyer for the chapter's pro bono consulting team.">
-          <img src="assets/img/fbla-vaquero-business-partners-sm.jpg" width="480" height="600" loading="lazy" decoding="async"
-               alt="Recruitment flyer reading Want real consulting experience, Vaquero Business Partners, now taking applications, with a team photo around a table.">
-        </button>
-        <p class="gfx__cap"><b>Vaquero Business Partners</b> Recruitment flyer for the consulting team I founded.</p>
-      </li>
-      <li class="gfx__item">
-        <button class="sheet__btn" type="button" data-lightbox
-                data-full="assets/img/fbla-mcallen-edc-career-talk.jpg"
-                data-caption="Career talk flyer with McAllen EDC leadership, November 5.">
-          <img src="assets/img/fbla-mcallen-edc-career-talk-sm.jpg" width="480" height="600" loading="lazy" decoding="async"
-               alt="Event flyer reading Career Talk with McAllen EDC, featuring Elizabeth Suarez and Ralph Garcia with date, time and room details.">
-        </button>
-        <p class="gfx__cap"><b>Career talk</b> Event flyer for a session with McAllen EDC leadership.</p>
-      </li>
-      <li class="gfx__item">
-        <button class="sheet__btn" type="button" data-lightbox
-                data-full="assets/img/fbla-compete-flyer.jpg"
-                data-caption="Competitive events meeting flyer, October 22.">
-          <img src="assets/img/fbla-compete-flyer-sm.jpg" width="480" height="621" loading="lazy" decoding="async"
-               alt="Event flyer with the word Compete in large type over a photo of five members in suits, with meeting date, time and room details.">
-        </button>
-        <p class="gfx__cap"><b>Compete</b> Flyer for the competitive events meeting.</p>
-      </li>
-    </ul>
-  </div>
-
-  <!-- SGA -->
-  <div class="wrap gfx-group" id="gfx-sga">
-    <h4 class="gfx-group__title">UTRGV Student Government</h4>
-    <ul class="gfx">
-      <li class="gfx__item">
-        <button class="sheet__btn" type="button" data-lightbox
-                data-full="assets/img/design-sga-invest-your-vote-solo.jpg"
-                data-caption="Invest Your Vote, solo campaign flyer for the 2026 to 2027 UTRGV Student Government election, with the full endorsement lockup.">
-          <img src="assets/img/design-sga-invest-your-vote-solo-sm.jpg" width="760" height="1013" loading="lazy" decoding="async"
-               alt="Campaign flyer reading Invest Your Vote for Jesus Jesse Pena, Edinburg Senator At-Large, with endorsement logos from ALPFA, ITSA, Enactus, CEO, IASA and IMA.">
-        </button>
-        <p class="gfx__cap"><b>Invest Your Vote</b> Solo flyer with the full endorsement lockup.</p>
-      </li>
-      <li class="gfx__item">
-        <button class="sheet__btn" type="button" data-lightbox
-                data-full="assets/img/design-sga-invest-your-vote-joint.jpg"
-                data-caption="Invest Your Vote, joint campaign flyer with Ruth Jara for the 2026 to 2027 UTRGV Student Government election.">
-          <img src="assets/img/design-sga-invest-your-vote-joint-sm.jpg" width="760" height="1013" loading="lazy" decoding="async"
-               alt="Joint campaign flyer reading Invest Your Vote featuring Ruth Jara and Jesus Jesse Pena in formal wear against a navy and gold layout.">
-        </button>
-        <p class="gfx__cap"><b>Invest Your Vote</b> Joint flyer with Ruth Jara, same lockup across a two candidate ticket.</p>
-      </li>
-    </ul>
   </div>
 </section>
 
@@ -765,7 +850,7 @@
             <span class="tl__loc"><i class="ph ph-map-pin" aria-hidden="true"></i> Pharr, TX</span></p>
           <p class="tl__body">Official communications on Facebook, Instagram and X for 8 campaigns across
             8 South Texas counties, plus a self started social media audit.</p>
-          <a class="link" href="#cs-txdot">Read the campaign</a>
+          <a class="link" href="#client-txdot">Read the campaign</a>
         </div>
       </li>
 
@@ -1086,6 +1171,6 @@
   </figure>
 </div>
 
-<script src="assets/js/site.js" defer></script>
+<script src="assets/js/site.js?v=3.1" defer></script>
 </body>
 </html>
