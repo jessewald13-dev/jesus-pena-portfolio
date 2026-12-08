@@ -20,15 +20,37 @@ closer to how it will behave when deployed.
 The whole site is static files, so it drops onto GitHub Pages, Netlify, Vercel,
 Cloudflare Pages or any bucket with no configuration. There is nothing to compile.
 
+One step before each deploy:
+
+```bash
+python3 tools/hash-assets.py
+```
+
+The stylesheet and the script carry a content hash in their filenames, for example
+`assets/css/site.58e6320f.css`. With no build step there is otherwise no way to tell
+a browser the stylesheet changed, and a returning visitor can get new HTML with a
+cached old stylesheet, which looks worse than either version alone. Hashing the name
+means the name changes whenever the bytes change, so there is no cached copy to
+reuse. The script rehashes both files and rewrites the references in `index.html`.
+It is idempotent, so running it when nothing changed does nothing.
+
+`python3 tools/hash-assets.py --check` exits non-zero if a filename no longer
+matches its contents. That is the one to run in CI or a pre-push hook.
+
+Because the filenames move, edit the file the glob finds (`assets/css/site.*.css`)
+rather than typing a path from memory, and run the script afterwards.
+
 ## Structure
 
 ```
-index.html                  the whole page
-assets/css/site.css         design tokens, layout, components
-assets/js/site.js           theme, nav, reveals, counters, rail, lightbox
-assets/fonts/               Phosphor icon font, subset to the 19 glyphs used
-assets/img/                 photography and design work, web-optimized
+index.html                       the whole page
+assets/css/site.<hash>.css       design tokens, layout, components
+assets/js/site.<hash>.js         theme, nav, reel playback, carousels, lightbox
+assets/fonts/                    Phosphor icon font, subset to the 20 glyphs used
+assets/img/                      photography and design work, web-optimized
+assets/video/                    8 reels at 720x1280, each with a poster frame
 assets/jesus-pena-jr-resume.pdf
+tools/hash-assets.py             content-hashes the css and js filenames
 ```
 
 Images ship in two sizes: `-sm` for grid and thumbnail use, full size for the

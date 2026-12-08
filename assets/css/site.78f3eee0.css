@@ -1,6 +1,10 @@
 /* ============================================================
    Jesus Pena Jr. - portfolio
 
+   The hash in this filename is the content hash. Edit the file the
+   glob finds, then run tools/hash-assets.py, which renames it and
+   updates index.html. Do that before every deploy.
+
    Corporate-modern shell over a sampled navy and gold brand.
    Cool neutral page, white cards, one 8px radius, one spacing
    scale. Newsreader is held back to two jobs: the hero name and
@@ -962,18 +966,27 @@ body.is-locked { overflow: hidden; }
 .sub__meta { margin-top: .45rem; font-size: .78rem; color: var(--muted); }
 
 /* ---------- the work grid ----------
-   Reels and graphics in one grid, one column width, each tile at its own
+   Reels and graphics together, one column width, each tile at its own
    height. These pieces run from 1:1 to 9:16, so a single frame ratio would
    letterbox most of them: a square spotlight in a 9:16 frame is more empty
-   card than artwork. Every tile is the piece itself at the column width,
-   which is what makes the block read as a contact sheet. */
+   card than artwork.
+
+   Masonry rather than rows: with a grid, every tile in a row sat on the
+   same baseline, so a short tile beside a 9:16 reel left a column of dead
+   space under it until the next row began. Columns let the next piece move
+   up into that gap. The trade is that multicol reads top to bottom per
+   column, so the visual order is not DOM order; that is fine for a contact
+   sheet, and the lightbox still steps in DOM order. */
 .work {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(188px, 1fr));
-  gap: clamp(.9rem, 1.8vw, 1.5rem);
-  align-items: start;
+  columns: 188px;
+  column-gap: clamp(.9rem, 1.8vw, 1.5rem);
 }
-.work--tight { grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: .9rem; }
+.work--tight { columns: 165px; column-gap: .9rem; }
+.work__item {
+  break-inside: avoid; -webkit-column-break-inside: avoid;
+  margin-bottom: clamp(.9rem, 1.8vw, 1.5rem);
+}
+.work--tight .work__item { margin-bottom: .9rem; }
 .work .sheet__btn {
   height: auto; padding: 0;
   box-shadow: var(--shadow-sm);
@@ -986,7 +999,11 @@ body.is-locked { overflow: hidden; }
 .work__cap b { display: block; color: var(--ink); font-weight: 500; margin-bottom: .12rem; }
 
 @media (max-width: 560px) {
-  .work, .work--tight { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; }
+  /* two columns on a phone, pinned rather than derived: the card's inner
+     width would otherwise fall under one 188px column and stack to a single
+     very long row of tiles */
+  .work, .work--tight { columns: 2; column-gap: .8rem; }
+  .work__item, .work--tight .work__item { margin-bottom: .8rem; }
   .work__cap { font-size: .76rem; margin-top: .5rem; }
 }
 
