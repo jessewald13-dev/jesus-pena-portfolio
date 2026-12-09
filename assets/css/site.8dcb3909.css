@@ -833,6 +833,11 @@ body.is-locked { overflow: hidden; }
   width: 100%; height: 100%; object-fit: cover; display: block;
   background: var(--navy);
 }
+/* Two of the TxDOT pieces are 16:9 spots rather than vertical reels. Same
+   frame, same radius, same navy ground, same cover fit: only the ratio
+   changes, so a horizontal spot fills its frame edge to edge instead of
+   being cropped into a vertical one. */
+.reel__frame--wide { aspect-ratio: 16 / 9; }
 .reel__sound {
   position: absolute; right: 8px; bottom: 8px;
   width: 34px; height: 34px;
@@ -982,6 +987,24 @@ body.is-locked { overflow: hidden; }
   column-gap: clamp(.9rem, 1.8vw, 1.5rem);
 }
 .work--tight { columns: 165px; column-gap: .9rem; }
+
+/* ---------- full-width spots ----------
+   The two DriveTexas pieces are 16:9 broadcast spots. Inside the masonry
+   grid a 16:9 tile in a 190px column came out 106px tall, too small to
+   watch, and multicol has no column spanning. So they get their own row
+   above the grid: same tile, same frame, same caption, same playback,
+   just the width a horizontal spot needs. The gap matches the grid's. */
+.work-wide {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(.9rem, 1.8vw, 1.5rem);
+  margin-bottom: clamp(.9rem, 1.8vw, 1.5rem);
+}
+.work-wide .work__item { margin-bottom: 0; }
+/* stacked on a phone: two across would put them back at thumbnail size */
+@media (max-width: 760px) {
+  .work-wide { grid-template-columns: 1fr; }
+}
 .work__item {
   break-inside: avoid; -webkit-column-break-inside: avoid;
   margin-bottom: clamp(.9rem, 1.8vw, 1.5rem);
@@ -1004,6 +1027,8 @@ body.is-locked { overflow: hidden; }
      very long row of tiles */
   .work, .work--tight { columns: 2; column-gap: .8rem; }
   .work__item, .work--tight .work__item { margin-bottom: .8rem; }
+  /* the spot row keeps the same gap as the grid it sits above */
+  .work-wide { gap: .8rem; margin-bottom: .8rem; }
   .work__cap { font-size: .76rem; margin-top: .5rem; }
 }
 
